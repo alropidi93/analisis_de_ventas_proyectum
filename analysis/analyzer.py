@@ -1,10 +1,10 @@
 
 def analyze_data(df):
-    \"\"\"Return a dict with analysis results:
+    """Return a dict with analysis results:
        - product_by_qty: DataFrame (producto, cantidad)
        - product_by_revenue: DataFrame (producto, total)
        - revenue_by_month: DataFrame/index with total per month
-    \"\"\"
+    """
     product_by_qty = df.groupby('producto', as_index=False)['cantidad'].sum().sort_values('cantidad', ascending=False)
     product_by_revenue = df.groupby('producto', as_index=False)['total'].sum().sort_values('total', ascending=False)
     # month as YYYY-MM string

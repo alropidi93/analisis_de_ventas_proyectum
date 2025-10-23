@@ -1,0 +1,1 @@
+db.product_by_qty.find().sort({cantidad: -1}).limit(3)

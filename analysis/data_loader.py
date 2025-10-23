@@ -2,10 +2,10 @@
 import pandas as pd
 
 def load_data(path: str):
-    \"\"\"Load ventas.csv without modifying the original file.
+    """Load ventas.csv without modifying the original file.
     The function performs in-memory cleaning and returns a DataFrame
     with an added 'total' column. It does not write any changes to disk.
-    \"\"\"
+    """
     df = pd.read_csv(path)
     # Basic validation in-memory
     # strip column names

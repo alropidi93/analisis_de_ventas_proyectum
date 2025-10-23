@@ -2,10 +2,10 @@
 from pymongo import MongoClient
 import pandas as pd
 
-def save_to_mongo(results, mongo_uri="mongodb://localhost:27017", db_name="ventas_db"):
-    \"\"\"Save analysis results into MongoDB. 
+def save_to_mongo(results, mongo_uri="mongodb://root:example@localhost:27017/", db_name="ventas_db"):
+    """Save analysis results into MongoDB. 
     results is the dict returned by analyze_data().
-    \"\"\"
+    """
     client = MongoClient(mongo_uri)
     db = client[db_name]
     # Convert DataFrames to dict records
